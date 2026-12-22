@@ -121,6 +121,7 @@ A curated union of AI-for-physics literature, organized with the taxonomy from [
 
 ### 2.3 Causal and Counterfactual Reasoning
 
+- [Zero-shot World Models Are Developmentally Efficient Learners](https://arxiv.org/abs/2604.10333) — arXiv:2604.10333, 2026.
 - [CAUSAL3D: A comprehensive benchmark for causal learning from visual data](https://arxiv.org/abs/2503.04852) — arXiv:2503.04852, 2025.
 - [PhySense: Principle-based physics reasoning benchmarking for large language models](https://arxiv.org/abs/2505.24823) — arXiv:2505.24823, 2025.
 - [Using causal threads to explain changes in a dynamic system](https://doi.org/10.1007/978-981-99-8088-8_18) — Int. Conf. Asian Digit. Libr., 2023.
