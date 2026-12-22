@@ -106,6 +106,7 @@ A curated union of AI-for-physics literature, organized with the taxonomy from [
 
 ### 2.2 Multimodal-grounded Reasoning
 
+- [Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model](https://arxiv.org/abs/2610.32177) — arXiv:2610.32177, 2026.
 - [P1-VL: bridging visual perception and scientific reasoning in physics Olympiads](https://arxiv.org/abs/2602.09443) — arXiv:2602.09443, 2026.
 - [TRACE: A framework for analyzing and enhancing stepwise reasoning in vision-language models](https://doi.org/10.18653/v1/2026.eacl-long.166) — EACL, 2026.
 - [DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning](https://doi.org/10.1038/s41586-025-09422-z) — Nat., 2025.
